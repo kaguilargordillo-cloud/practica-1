@@ -24,6 +24,15 @@
         </header>
         <main>
             <<h1>Bienvenido a la página de Kevin</h1>
+            <div class="card">
+                <img class="card-img-top" src="holder.js/100x180/" alt="Title" />
+                <div class="card-body">
+                    <h4 class="card-title">Aplicaciones Web</h4>
+                    <p class="card-text">Grado: 4 Grupo:B</p>
+                    <p class="card-text">         Autor: Kevin Josué Aguilar Gordillo</p>
+                </div>
+            </div>
+            
         </main>
         <footer>
             <!-- place footer here -->
